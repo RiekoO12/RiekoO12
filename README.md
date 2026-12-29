@@ -1,4 +1,4 @@
-<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22RiekoO12%22%2C%22name%22%3A%22Rieko%20Ortiz%22%2C%22email%22%3A%22packer2ortiz%40gmail.com%22%2C%22linkedin%22%3A%22%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22An%20aspiring%20IT%20technician%20aiming%20to%20move%20into%20cybersecurity%20typically%20possesses%20a%20foundational%20background%20in%20IT%20support%2C%20help%20desk%20operations%2C%20or%20system%20administration.%20Armed%20with%20a%20practical%20understanding%20of%20hardware%2C%20operating%20systems%2C%20and%20user%20troubleshooting%2C%20they%20are%20looking%20to%20pivot%20their%20technical%20curiosity%20toward%20threat%20detection%2C%20risk%20management%2C%20and%20digital%20defense.%22%2C%22themeIdx%22%3A3%2C%22skills%22%3A%5B%22Troubleshooting%22%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%2C%22Help%20Desk%20Specialist%22%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%7B%22name%22%3A%22Configure%20Printers%20and%20External%20Devices%22%2C%22desc%22%3A%22%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
+<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22RiekoO12%22%2C%22name%22%3A%22Rieko%20Ortiz%22%2C%22email%22%3A%22packer2ortiz%40gmail.com%22%2C%22linkedin%22%3A%22%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22An%20aspiring%20IT%20technician%20aiming%20to%20move%20into%20cybersecurity%20typically%20possesses%20a%20foundational%20background%20in%20IT%20support%2C%20help%20desk%20operations%2C%20or%20system%20administration.%20Armed%20with%20a%20practical%20understanding%20of%20hardware%2C%20operating%20systems%2C%20and%20user%20troubleshooting%2C%20they%20are%20looking%20to%20pivot%20their%20technical%20curiosity%20toward%20threat%20detection%2C%20risk%20management%2C%20and%20digital%20defense.%22%2C%22themeIdx%22%3A3%2C%22skills%22%3A%5B%22Troubleshooting%22%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%2C%22Help%20Desk%20Specialist%22%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%7B%22name%22%3A%22Foundational%20Skills%20for%20IT%20Professionals%22%2C%22issuer%22%3A%22MyComputerCareer%22%2C%22link%22%3A%22%22%2C%22badge%22%3A%22%22%7D%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%7B%22name%22%3A%22Configure%20Printers%20and%20External%20Devices%22%2C%22desc%22%3A%22%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
 
 <div align="center">
 
@@ -25,6 +25,14 @@ An aspiring IT technician aiming to move into cybersecurity typically possesses 
 ## Skills Learned
 
 🖥️ Tech Essentials: ![Troubleshooting](https://img.shields.io/badge/Troubleshooting-8250df?style=flat-square)
+
+---
+
+## 🏆 Certifications & Digital Badges
+
+| Certification | Issuer | Verify | Badge |
+|---|---|---|---|
+| Foundational Skills for IT Professionals | MyComputerCareer | — | — |
 
 ---
 
